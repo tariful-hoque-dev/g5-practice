@@ -1,5 +1,7 @@
 # Group 5 Practice Deploy
 
+**লাইভ লিংক:** https://g5-practice.vercel.app
+
 YSSE INNOVATION 1.0 (Inter-Wing Hackathon 2026) এর জন্য Group 5-এর **অনুশীলন রিপো**।
 এখানে আমরা শুধু Git, Pull Request, GitHub Actions আর Vercel auto deploy অনুশীলন করি।
 **এটি হ্যাকাথনের প্রকল্প নয়।** আসল প্রকল্পের রিপো অফিসিয়াল সমস্যা প্রকাশের পর (২৩ ডিসেম্বর রাত ১১টা) নতুন করে খোলা হবে।
